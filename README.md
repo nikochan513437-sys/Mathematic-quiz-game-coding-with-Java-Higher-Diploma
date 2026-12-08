@@ -1,2 +1,1 @@
-# Mathematic-quiz-game-coding-with-C-Higher-Diploma
-This is a Math quiz game i code with C++ in my course C++ Programming and Data Structure of Higher Diploma
+go to the right hand side "Releases" and then download and unzip the "MathQuiz.zip", open your command prompt and then change directory to this folder and then type java Quiz newmc.txt in your command prompt
